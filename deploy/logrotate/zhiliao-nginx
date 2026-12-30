@@ -1,0 +1,12 @@
+/opt/zhiliao/logs/nginx/*.log {
+    daily
+    rotate 7
+    missingok
+    notifempty
+    compress
+    delaycompress
+    sharedscripts
+    postrotate
+        docker kill -s USR1 zhiliao-web-1 >/dev/null 2>&1 || true
+    endscript
+}

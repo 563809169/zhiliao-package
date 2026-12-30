@@ -1,0 +1,22 @@
+[Unit]
+Description=Zhiliao execution node (manages per-user Docker containers on this worker)
+After=network-online.target docker.service
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+# 配置全部走 EnvironmentFile（权限 600），密钥不写入 unit
+EnvironmentFile=/etc/zhiliao-node/env
+ExecStart=/usr/local/bin/zhiliao-node
+Restart=always
+RestartSec=3
+SupplementaryGroups=docker
+LimitNOFILE=1048576
+NoNewPrivileges=yes
+ProtectSystem=full
+PrivateTmp=yes
+ReadWritePaths=/data/users
+
+[Install]
+WantedBy=multi-user.target

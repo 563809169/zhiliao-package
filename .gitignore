@@ -1,0 +1,11 @@
+# 本地生成/下载产物（不应提交）
+.env
+.fetch-tmp/
+logs/
+backend/*.jar
+frontend/dist/
+node/bin/
+client/*.AppImage
+client/*.deb
+client/*.exe
+node/zhiliao-node-*.tar.gz

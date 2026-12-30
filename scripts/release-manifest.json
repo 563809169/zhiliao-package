@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "attachments": {
+    "zhiliao-client-0.2.0-x64-setup.exe.part-aa": "236075cffbc40c800a3d3c655a1237ce36922cfcc3fbd59d9c404d856abdc9e4",
+    "zhiliao-client-0.2.0-x64-setup.exe.part-ab": "54628fa39e4415b751afdaf618f14b7a52bf4aecbf49f8a2e58355327831b899",
+    "zhiliao-client-0.2.0-x64-setup.exe.part-ac": "08ebeed9ad691eb2aa8174ce0b7480482744e7df055fee962b0cf1696e53c210",
+    "zhiliao-client-0.2.0-x86_64.AppImage.part-aa": "29c53feb3431b9751f8bc4a5887c857e7f4f3908ade03f61fb2153b4992d1b04",
+    "zhiliao-client-0.2.0-x86_64.AppImage.part-ab": "d9e01b97984748b30c6ca79f22351d86f0721d835237b62fbcadb7cfa24b3983",
+    "zhiliao-client-0.2.0-x86_64.AppImage.part-ac": "1ceabcac6f1931ebab63ede4057098021361e506f42f9b9a42059a2e2b579b41",
+    "zhiliao-client_0.2.0_amd64.deb.part-aa": "97eb53b4dd61b97261dcab49e272ec0d3c2d1ec6133a33ab9732ac1fcb0284b0",
+    "zhiliao-client_0.2.0_amd64.deb.part-ab": "c96cdc0a243dc7efacc09917dba54f7fc6e803d31597050058ee320880ed0a70",
+    "zhiliao-client_0.2.0_amd64.deb.part-ac": "5dd21e41bd1b8b051212a2640e5b9d19c37ce21e3d20397d800e1ac49eb62df7",
+    "zhiliao-node-0.2.0-linux-x64.tar.gz": "9921969532fbfa741d28af976f15566697e75893f4de20ad158f7e67b7b84996",
+    "zhiliao-server-0.2.0.jar.part-aa": "a7d74ca0806fde0b21fafd17c63c36102b67081a05347c162694cb0ac0aa120d",
+    "zhiliao-server-0.2.0.jar.part-ab": "55be1b89c74e1d4a4abdd8f836ce9f61ceedc763fd23b32e0983bff6371f2d13"
+  },
+  "checksums": {
+    "backend/zhiliao-server-0.2.0.jar": "d027824f0fb039c02cb6540ef607ccc4565c9db3aab478cb0ab72710d187e080",
+    "node/zhiliao-node-0.2.0-linux-x64.tar.gz": "9921969532fbfa741d28af976f15566697e75893f4de20ad158f7e67b7b84996",
+    "client/zhiliao-client-0.2.0-x86_64.AppImage": "277ebebd51b5d8ee21d832920c1c7dd3133f72ab16d7dcc691b83d04b994847f",
+    "client/zhiliao-client_0.2.0_amd64.deb": "c8f2eae8a66f03060a5f2e2f3280e80f43c1ef9666dc5c58fd5aa1eba4d06c90",
+    "client/zhiliao-client-0.2.0-x64-setup.exe": "a059f70317d6047ac1eb7ba5e0140a928d835e49eb3c88c82048bcc2149d2b04"
+  }
+}
